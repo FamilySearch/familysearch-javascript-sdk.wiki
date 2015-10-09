@@ -24,4 +24,4 @@ To add the redirect URI to an existing app, follow these steps:
 * Click the "Add" button and make sure the app key appears on the screen.
 * Click the "Save Changes" button.
 
-## (Proceed to [Step 2](https://github.com/FamilySearch/javascript-sdk-sample-app/wiki/installation) of the tutorial.)
+## (Proceed to [Step 2](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/installation) of the tutorial.)
