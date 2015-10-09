@@ -17,4 +17,4 @@ To complete the tutorial you will need to alternate between running and editing 
 * From your system console, run `node tutorial.js`
 * In a browser, load `http://localhost:8088` and complete the tutorial as instructed.
 
-## (Proceed to [Step 4](https://github.com/FamilySearch/javascript-sdk-sample-app/wiki/Using-the-SDK-Documentation) if Desired.)
+## (Proceed to [Step 4](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Using-the-SDK-Documentation) if Desired.)
