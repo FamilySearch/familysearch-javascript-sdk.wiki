@@ -15,4 +15,4 @@ To enable your app to access the JavaScript SDK, complete the following steps:
 
   This line downloads the JavaScript SDK for your app to access. 
 
-##(Proceed to [Step 3](https://github.com/FamilySearch/javascript-sdk-sample-app/wiki/Tutorial) of the tutorial)
+##(Proceed to [Step 3](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Tutorial) of the tutorial)
