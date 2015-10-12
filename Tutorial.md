@@ -6,7 +6,7 @@ Complete the activities in this document in sequence.
 
 ##Set Up a Project
 
-* Download or copy the tutorial.js [gist file]() into your project folder.
+* Download or copy the tutorial.js [gist file](https://gist.github.com/fsdevsupport/9fdc6628dd10deb9cc88) into your project folder.
 
 To complete the tutorial you will need to alternate between running and editing the tutorial.js file.
 
