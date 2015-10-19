@@ -2,7 +2,7 @@
 
 **Tutorial (DRAFT)**
 * Step 1: [[Register|register]]
-* Step 2: [[Download the JavaScript SDK|Installation]]
+* Step 2: [[Enable JavaScript SDK|Installation access]]
 * Step 3: [[Run tutorial.js|Tutorial]]
 * Step 4: [[Use the SDK Documentation|Using the SDK Documentation]]
 
