@@ -4,7 +4,7 @@ For this tutorial you will access a [node-static](https://github.com/cloudhead/n
 
 Run the following two commands at a console prompt from your JavaScript tutorial project folder:
 
-`npm install -g node-static
-static`
+```npm install -g node-static
+static```
 
 ##(Proceed to [Step 3](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Tutorial) of the tutorial)
