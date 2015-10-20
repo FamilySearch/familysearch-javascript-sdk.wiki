@@ -14,6 +14,6 @@ Complete the following activities in sequence:
 
 * Open your project copy of tutorial.html in an editor.
 
-* In a browser, load `http://localhost:8080/tutorial.html` and complete the tutorial as instructed.
+* In a browser, load `http://127.0.0.1:8080/tutorial.html` and complete the tutorial as instructed.
 
 ## (Proceed to [Step 4](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Using-the-SDK-Documentation) if Desired.)
