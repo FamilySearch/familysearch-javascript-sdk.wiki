@@ -2,7 +2,7 @@
 
 **NOTE:** It is required that you complete the previous steps of this tutorial before proceeding.
 
-This tutorial app will get you started with using the FamilySearch JavaScript SDK.
+This tutorial app will get you started with the FamilySearch JavaScript SDK.
 Complete the activities in this document in sequence.
 
 * Clone or copy the [FamilySearch JavaScript SDK Tutorial](https://github.com/fsdevsupport/FamilySearch-JavaScript-Tutorial-App) into a local project folder.
