@@ -1,10 +1,10 @@
-#Step 2: Start the Nodejs server.
+#Step 2: Enable Access to a Node Server
 
-To initialize your local node server, complete the following steps:
+For this tutorial you will access a [node-static](https://github.com/cloudhead/node-static) server that will process the tutorial.html file commands. 
 
-1. Install [Node.js](https://nodejs.org/en/) if it is not already installed.
-2. On a system console from your app project folder, install the app's dependencies:
+Run the following two commands at a console prompt from your JavaScript tutorial project folder:
 
-   `npm install`
-   
+`npm install -g node-static`
+`static`
+
 ##(Proceed to [Step 3](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Tutorial) of the tutorial)
