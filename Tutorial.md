@@ -10,7 +10,7 @@ To complete the tutorial you will need to alternate between running and editing 
 
 Complete the following activities in sequence:
 
-* Clone or copy the [FamilySearch JavaScript SDK Tutorial](https://github.com/fsdevsupport/FamilySearch-JavaScript-Tutorial-App) into a local project folder.
+* Clone or copy the Github [FamilySearch JavaScript SDK Tutorial project](https://github.com/FamilySearch/javascript-sdk-tutorial-app) into a local project folder.
 
 * Open your project copy of tutorial.html in an editor.
 
