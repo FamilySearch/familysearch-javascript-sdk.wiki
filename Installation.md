@@ -1,7 +1,9 @@
 #Step 2: Set Up Your Test Environment
 
 1. Create a local project folder with the tutorial files in it.
+
 **NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project.
+
 * Go to the Github [FamilySearch JavaScript SDK Tutorial project.](https://github.com/FamilySearch/javascript-sdk-tutorial-app)
 
 * Get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
