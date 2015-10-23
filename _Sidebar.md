@@ -2,7 +2,7 @@
 
 **Tutorial (DRAFT)**
 * Step 1: [[Register|register]]
-* Step 2: [[Enable access|Installation]] to a node server
+* Step 2: [[Set Up|Installation]] your test environment
 * Step 3: [[Run tutorial.html|Tutorial]]
 * Step 4: [[Use the SDK Documentation|Using the SDK Documentation]]
 
