@@ -2,23 +2,23 @@
 
 1. Create a local project folder with the tutorial files in it.
 
-**NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project.
+  **NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project.
 
 * Go to the Github [FamilySearch JavaScript SDK Tutorial project.](https://github.com/FamilySearch/javascript-sdk-tutorial-app)
 
 * Get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
 
-`git clone <http-tutorial-project-utl>`
+  `git clone <http-tutorial-project-utl>`
 
-A project folder is created that contains all the files needed for you to complete the tutorial.
+  A project folder is created that contains all the files needed for you to complete the tutorial.
 
 2. For this tutorial you will access a [node-static](https://github.com/cloudhead/node-static) server to process the tutorial.html file commands. 
 
 * Run the following two commands at a console prompt from your JavaScript tutorial project folder:
 
-```
-npm install -g node-static
-static
-```
+  ```
+  npm install -g node-static
+  static
+  ```
 
 ##(Proceed to [Step 3](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Tutorial) of the tutorial)
