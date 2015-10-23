@@ -2,7 +2,7 @@
 
 1. Create a local project folder with the tutorial files in it.
 
-  **NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project.
+  **NOTE:** You must have the [Git versioning system](http://git-scm.com/downloads) installed in order to clone this project. Alternatively, you can copy the content of the files one at a time to a project folder you create locally.
 
   * Go to the Github [FamilySearch JavaScript SDK Tutorial project.](https://github.com/FamilySearch/javascript-sdk-tutorial-app)
 
