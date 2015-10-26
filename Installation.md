@@ -15,7 +15,7 @@
 2. For this tutorial you will access a [node-static](https://github.com/cloudhead/node-static) server to process the tutorial.html file commands. 
 
   * Open a console and move to the project folder you just created.
-  * Run the following two commands at a console prompt:
+  * Run the following two commands at the console prompt:
   ```
   npm install -g node-static
   static
