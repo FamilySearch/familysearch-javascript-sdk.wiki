@@ -11,17 +11,17 @@ You must create your app and assign it a redirect URI on FamilySearch. When your
 To create a new app, follow these steps:
 * Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site.
 * Click the "Create App" button and add a redirect URI. The redirect URI is your web-accessible project URI.
- * If you know your project URI, the format for the redirect URI is `http://YOURPROJECTURI/tutorial.js`
- * If you do **not** know your project URI, you can have PHP run its own self-embedded server and use the following redirect URI:
-`http://localhost:5000/tutorial.js`
-* **Important!** Verify that your app key appears on the screen. If it has not yet appeared, refresh your screen until you see the app key.
+ * If you know your project URI, the format for the redirect URI is `http://YOURPROJECTURI/tutorial.html`
+ * For the JavaScript SDK tutorial use the following redirect URI:
+`http://127.0.0.1:8080/tutorial.html`
+* **Important!** When creating a new app, verify that your app key appears on the screen.
 * Click the "Save Changes" button.
 
 To add the redirect URI to an existing app, follow these steps:
 * Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site.
-* Click an existing app name to open the Application Details page.
+* Click an existing app name to open the Details page.
 * Enter the new redirect URI in the empty text box at the bottom of the list of URIs.
-* Click the "Add" button and make sure the app key appears on the screen.
+* Click the "Add" button.
 * Click the "Save Changes" button.
 
 ## (Proceed to [Step 2](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/installation) of the tutorial.)
