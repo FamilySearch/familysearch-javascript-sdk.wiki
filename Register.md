@@ -6,7 +6,7 @@ Follow these instructions to register yourself with FamilySearch as a partner de
 * If you do not already have access to the FamilySearch sandbox, [Register as a FamilySearch Developer](https://grms.force.com/Developer/FSDev_DevRegistration) to obtain a partner account. You will be given a user name and password to access the FamilySearch sandbox.
 
 ## App Creation
-You must create your app and assign it a redirect URI on FamilySearch. When your app is created, an app key is assigned to it. Your app key is required in order to authenticate with FamilySearch. The first thing you must do in order to access FamilySearch is to authenticate.
+You need an app with an assigned redirect URI on FamilySearch. Your app has an app key which is required in order to authenticate with FamilySearch. The first thing you must do in order to access FamilySearch is to authenticate.
 
 To create a new app, follow these steps:
 * Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site.
@@ -20,7 +20,7 @@ To create a new app, follow these steps:
 To add the redirect URI to an existing app, follow these steps:
 * Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site.
 * Click an existing app name to open the Details page.
-* Enter the new redirect URI in the empty text box at the bottom of the list of URIs.
+* Enter `http://127.0.0.1:8080/tutorial.html` in the empty text box at the bottom of the list of URIs.
 * Click the "Add" button.
 * Click the "Save Changes" button.
 
