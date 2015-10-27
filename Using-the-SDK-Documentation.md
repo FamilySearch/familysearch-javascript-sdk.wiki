@@ -1,4 +1,4 @@
-# Step 4: Examine the FamilySearch JavaScript SDK Documentation
+# Step 4: Browse the FamilySearch JavaScript SDK Documentation
 
 Take a few minutes to familiarize yourself with the [FamilySearch JavaScript SDK documentation](http://familysearch.github.io/familysearch-javascript-sdk/).
 
