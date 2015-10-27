@@ -8,11 +8,11 @@
 
   * Get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
 
-  `git clone <http-tutorial-project-utl>`
+  `git clone <http-tutorial-project-url>`
 
   A project folder is created that contains all the files needed for you to complete the tutorial.
 
-2. For this tutorial you will access a [node-static](https://github.com/cloudhead/node-static) server to process the tutorial.html file commands. 
+2. For this tutorial you will access a [node-static](https://github.com/cloudhead/node-static) server to process the tutorial.html file commands. Enable the node-static server.
 
   * Open a console and move to the project folder you just created.
   * Run the following two commands at the console prompt:
