@@ -8,7 +8,7 @@ Follow these instructions to register yourself with FamilySearch as a partner de
 ## App Creation
 You need an app in your FamilySearch partner account with an assigned redirect URI. Your app's redirect URI and app key are required in order to authenticate with FamilySearch.
 
-To create a new app, follow these steps:
+**To create a new app,** follow these steps:
 * Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site.
 * Click the "Create App" button and fill in the form. When using the JavaScript SDK the redirect URI can just be your web-accessible domain.
  * The format for the redirect URI is `http://YOURDOMAIN`
@@ -18,7 +18,7 @@ To create a new app, follow these steps:
 * **Important!** When creating a new app, verify that your app key appears on the screen.
 * Click the "Save Changes" button.
 
-To add the redirect URI to an existing app, follow these steps:
+**To add the redirect URI to an existing app,** follow these steps:
 * Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site.
 * Click an existing app name to open the Details page.
 * Enter `http://127.0.0.1:8080` in the empty text box at the bottom of the list of URIs.
