@@ -4,7 +4,7 @@
 
   Go to the Github [FamilySearch JavaScript SDK Tutorial project.](https://github.com/FamilySearch/javascript-sdk-tutorial-app)
 
-  * If you have the [Git versioning system](http://git-scm.com/downloads) installed, you can use clone the project as follows:
+  * If you have the [Git versioning system](http://git-scm.com/downloads) installed, you can clone the project as follows:
     * Get the "HTTPS Clone URL" and copy it into the follow command to run from a console prompt at the location you want your project folder to reside.
 
       `git clone <http-tutorial-project-url>`
