@@ -1,0 +1,3 @@
+The SDK has two dependencies: [es6-promise](https://github.com/jakearchibald/es6-promise) and [isomorphic-fetch](https://github.com/matthew-andrews/isomorphic-fetch). They are both polyfills which means in the future we'll be able to remove them.
+
+Previous versions of the SDK supported multiple HTTP and Promise libraries. This proved difficult to maintain and test. Shipping with built-in support sacrifices a few kilobytes for the sake of sanity.
