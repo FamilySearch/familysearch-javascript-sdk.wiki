@@ -8,7 +8,7 @@ There are three different types of source files:
 
 All classes extend `BaseClass` which contains common functionality for managing IDs and links, maintaining pointers to the SDK instance that the object is associated with, and serialization. Each class is in its own file in the `src/classes` directory.
 
-All constructors have `[(client, data)]` as their signature. `client` is an SDK instance. Each object needs a reference to the SDK instance that created it, otherwise it won't be able to make any requests to the API for retrieving additional data or saving changes.
+All constructors have `(client, data)` as their signature. `client` is an SDK instance. Each object needs a reference to the SDK instance that created it, otherwise it won't be able to make any requests to the API for retrieving additional data or saving changes.
 
 `data` is an optional JSON object containing the data for the object. The structure of the JSON should match what is returned by the API.
 
