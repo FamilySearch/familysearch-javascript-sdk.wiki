@@ -18,6 +18,8 @@ Any object can be turned back into a JSON object by calling `toJSON()` or serial
 
 Modules are groupings of common functionality. They determine the groupings contained in the [SDK documentation](http://familysearch.github.io/familysearch-javascript-sdk/2.1/#/api) and largely reflect the groupings contained in the [API documentation](https://familysearch.org/developers/docs/api/resources).
 
+Not all methods can be called directly due to Collections defining entry points into the API. For example, you can't request a person's change history without first requesting the person and then requesting their changes by calling `getChanges()` on the person object. This means many methods only accept a full URL while only a few methods can also accept an ID.
+
 ### Other
 
 * `FamilySearch.js` is the main file that contains the definition of the FamilySearch class, includes all other files it needs, and handles instantiation of SDK instances.
