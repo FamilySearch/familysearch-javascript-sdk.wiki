@@ -1,9 +1,3 @@
-There are three different types of source files:
-
-1. Classes
-2. Modules
-3. Other
-
 ### Classes
 
 All classes extend `BaseClass` which contains common functionality for managing IDs and links, maintaining pointers to the SDK instance that the object is associated with, and serialization. Each class is in its own file in the `src/classes` directory.
