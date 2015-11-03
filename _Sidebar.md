@@ -16,5 +16,4 @@
 
 **Design**
 * [[Dependencies]]
-* [[Building Documentation]]
 * [[Testing]]
