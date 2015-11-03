@@ -13,3 +13,6 @@
 **Documentation**
 * [gedcomx-javascript SDK documentation](http://familysearch.github.io/familysearch-javascript-sdk/)
 * [FamilySearch Guides](https://familysearch.org/developers/docs/guides)
+
+**Design**
+* [[Testing]]
