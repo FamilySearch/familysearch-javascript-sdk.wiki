@@ -15,5 +15,6 @@
 * [FamilySearch Guides](https://familysearch.org/developers/docs/guides)
 
 **Design**
+* [[Architecture]]
 * [[Dependencies]]
 * [[Building and Testing|Building-and-Testing]]
