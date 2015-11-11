@@ -42,8 +42,7 @@ Your app must first authenticate a user with FamilySearch.
 To authenticate you must use an app key that is assigned to your app by FamilySearch.
 This app key is used to obtain an access token which is required by each FamilySearch API endpoint.
 
-1. Insert the following AUTHENTICATE code into the tutorial.html file.
-  The `require` command and `use` command enable the PHP SDK library. 
+1. Insert the following AUTHENTICATE code into the tutorial.html file. 
 
   ```
   <script>  // Instantiate the SDK client
