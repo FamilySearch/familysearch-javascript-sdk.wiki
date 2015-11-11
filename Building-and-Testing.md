@@ -31,3 +31,5 @@ Steps for cutting a new release (new version):
 3. Tag the updated `gh-pages` branch with the new version via the [Releases](https://github.com/FamilySearch/familysearch-javascript-sdk/releases) tab in GitHub.
 
 The `gh-pages` branch must be tagged, as opposed to the master branch, so that the CDN jsDelivr can find the packaged version of the SDK for distribution.
+
+We recommend working on a development branch and then only pushing to master when you're ready to cut a release. The reason is that the version in the `package.json` file determines both which version of the docs get updated as well as if/when anything is published on npm. If you were planning to add multiple features which each new feature in a separate commit to master, you might think you could bump the minor version number so that a new version of the docs is created. However that will publish a new version to npm which won't contain any of the later features you add. To get around this, you commit to a development branch and rev the version number there when you're ready, then merge all the changes into the master branch at once and publish the release.
