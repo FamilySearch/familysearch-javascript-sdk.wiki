@@ -3,7 +3,7 @@
 **Tutorial**
 * Step 1: [[Register|register]]
 * Step 2: [[Set Up|setup2]] your test environment
-* Step 3: [[Run|Tutorial]] tutorial.html
+* Step 3: [[Build|Tutorial]] tutorial.html
 * Step 4: [[Browse|Using the SDK Documentation]] the SDK Documentation
 
 **Sample App**
