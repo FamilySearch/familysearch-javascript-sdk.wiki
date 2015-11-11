@@ -70,7 +70,7 @@ This app key is used to obtain an access token which is required by each FamilyS
 
 2. Find your app key in the FamilySearch Developer website on the [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) page.
 3. Copy your app key into the designated line of the AUTHENTICATE code.
-4. Save tutorial.html and refresh the page that is running it in your browser.
+4. Save tutorial.html and refresh the browser page that is running it.
 
 ## Read the Current Tree Person
 With your access token you can now use any of the methods in the JavaScript SDK.
@@ -108,7 +108,7 @@ Start by reading the current person in the FamilySearch Tree.
 
   ```
 
-2. Save tutorial.html and refresh the page that is running it in your browser.
+2. Save tutorial.html and refresh the browser page that is running it.
 
 ## Search for People in the Tree
 You can specify search criteria to perform a search for people in the tree.
@@ -187,7 +187,7 @@ You can specify search criteria to perform a search for people in the tree.
   </script>
 
   ```
-2. Save tutorial.html and refresh the page that is running it in your browser.
+2. Save tutorial.html and refresh the browser page that is running it.
 3. Perform a few searches to demonstrate the search capability.
 
 ## Read a Tree Person by Person ID
@@ -231,7 +231,7 @@ If you know a person ID (PID) of someone in the Tree you can read the details of
   </script>
 
   ```
-2. Save tutorial.html and refresh the page that is running it in your browser.
+2. Save tutorial.html and refresh the browser page that is running it.
 3. Use a person ID from your search to read that person by PID.
 
 ## (Proceed to [Step 4](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Using-the-SDK-Documentation) if Desired.)
