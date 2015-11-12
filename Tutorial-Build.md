@@ -234,4 +234,4 @@ If you know a person ID (PID) of someone in the Tree you can read the details of
 2. Save tutorial.html and refresh the browser page that is running it.
 3. Use a person ID from your search to read that person by PID.
 
-## (Proceed to [Step 4](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/Using-the-SDK-Documentation) if Desired.)
+## (Proceed to [Step 4](https://github.com/FamilySearch/familysearch-javascript-sdk/wiki/tutorial-browse) if Desired.)
