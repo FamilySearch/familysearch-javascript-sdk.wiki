@@ -58,8 +58,7 @@ This app key is used to obtain an access token which is required by each FamilyS
       client.getAccessToken().then(function(){
         return client.getCurrentUser();
       }).then(function(response) {
-        $('#user-info').append('CONGRATULATIONS!!! User '+response.getUser().getContactName()+' is signed in.<br>
-         The access token has been stored in a session so that future interactions in this tutorial are authenticated.<br><br>Now update the tutorial app to READ CURRENT TREE PERSON.');
+        $('#user-info').append('CONGRATULATIONS!!! User '+response.getUser().getContactName()+' is signed in.<br>The access token has been stored in a session so that future interactions in this tutorial are authenticated.<br><br>Now update the tutorial app to READ CURRENT TREE PERSON.');
       });
     };
   </script>
