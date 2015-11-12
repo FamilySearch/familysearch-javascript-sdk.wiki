@@ -11,8 +11,8 @@ You need an app in your FamilySearch partner account with an assigned redirect U
 **To create a new app,** follow these steps:
 * Go to [My Apps](https://grms.force.com/Developer/FSDev_MyAppsListPage) on the FamilySearch Developer site.
 * Click the "Create App" button and fill in the form. When using the JavaScript SDK the redirect URI can just be your web-accessible domain.
- * The format for the redirect URI is `http://YOURDOMAIN`
- * When using the JavaScript SDK, the app's redirect URI does not need to be a page that actually exists, it just needs to be a page on the same domain. If you set the redirect URI to the base path of the current domain, the app will work wherever it runs. You do not have to change this between development and production. For the JavaScript SDK tutorial use the following redirect URI:
+ * Set the redirect URI to the base path of the current domain and the app will work wherever it runs. You do not have to change this between development and production.The format for the redirect URI is `http://YOURDOMAIN`
+ * For this tutorial, use the following redirect URI:
 `http://127.0.0.1:8080`
 * Click "Add", then click "Create App"
 * **Important!** When creating a new app, verify that your app key appears on the screen.
