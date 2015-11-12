@@ -1,10 +1,10 @@
 **[[Home]]**
 
 **Tutorial**
-* Step 1: [[Register|register]]
-* Step 2: [[Set Up|setup2]] your test environment
-* Step 3: [[Build|Tutorial]] tutorial.html
-* Step 4: [[Browse|Using the SDK Documentation]] the SDK Documentation
+* Step 1: [[Register|tutorial register]]
+* Step 2: [[Set Up|tutorial set up]] your test environment
+* Step 3: [[Build|Tutorial build]] tutorial.html
+* Step 4: [[Browse|tutorial browse]] the SDK Documentation
 
 **Sample App**
 * [Run the Sample App](https://fs-javascript-sdk-sample-app.herokuapp.com/)
