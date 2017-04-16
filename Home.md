@@ -1,4 +1,4 @@
-#Welcome to the javascript-sdk wiki!#
+#Welcome to the javascript-sdk wiki!
 
 This wiki will help get you started with the FamilySearch API JavaScript SDK to develop FamilySearch certified apps.
 
